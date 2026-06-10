@@ -1,0 +1,21 @@
+{
+  "name": "jornada-florescer-crm-api",
+  "version": "1.0.0",
+  "description": "Webhook Cakto -> Notion -> WhatsApp para Jornada Florescer.",
+  "private": true,
+  "scripts": {
+    "check": "node -e \"require('./api'); require('./api/health'); require('./api/webhook/cakto'); console.log('ok')\""
+  },
+  "keywords": [
+    "notion",
+    "webhook",
+    "cakto",
+    "crm",
+    "whatsapp"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@notionhq/client": "^2.2.15",
+    "dotenv": "^16.4.5"
+  }
+}

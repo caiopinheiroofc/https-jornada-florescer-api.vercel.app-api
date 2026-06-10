@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "rewrites": [
+    {
+      "source": "/health",
+      "destination": "/api/health"
+    },
+    {
+      "source": "/webhook/cakto",
+      "destination": "/api/webhook/cakto"
+    }
+  ]
+}
